@@ -1,6 +1,4 @@
-# The fun begins here. So you decided to join the revolution of this mad nerds... :+1: 
-
-This is not that easy road. Lot of things has to be done..... A lot. Here is the list of the things to be done.
+# The fun begins here. So you decided to join the revolution of these mad nerds... :+1: This is not that easy road. Lot of things has to be done..... A lot. Here is the list of the things to be done.
 
 - [ ] A GUI for the engine which is cross platform.
 - [ ] Support basic image formats.
